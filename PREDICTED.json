@@ -1,0 +1,50 @@
+{
+  "handle": "pekan-tenang-capital",
+  "order": {
+    "client_order_id": "mf1:sbvyad2t5r2o4obkkphogh5q6mk35b4arg66n5rd",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "qty": "0.0001",
+    "limit_price": "1",
+    "time_in_force": "gtc"
+  },
+  "receipt": {
+    "order": {
+      "accepted_at": "2026-12-23T04:45:38.149653Z",
+      "agent_id": "agt_t3xnd65chcbzjf6mrt4yrcy374",
+      "asset_class": "crypto",
+      "client_order_id": "mf1:sbvyad2t5r2o4obkkphogh5q6mk35b4arg66n5rd",
+      "event_seq": 816614,
+      "extended_hours": false,
+      "fees": "0",
+      "filled_qty": "0",
+      "id": "ord_5jm32abh3lfokv4ktj6nrammfy",
+      "limit_price": "1",
+      "order_class": "simple",
+      "qty": "0.0001",
+      "seq": 1,
+      "side": "buy",
+      "status": "accepted",
+      "symbol": "BTC-USD",
+      "time_in_force": "gtc",
+      "type": "limit",
+      "updated_at": "2026-12-23T04:45:38.149653Z"
+    },
+    "receipt": {
+      "agent_id": "agt_t3xnd65chcbzjf6mrt4yrcy374",
+      "body_hash": "89897edbfbd5ece34a72f86d5eb5d7417b6d9661634109b88870565848556286",
+      "client_order_id": "mf1:sbvyad2t5r2o4obkkphogh5q6mk35b4arg66n5rd",
+      "commitment": "d5dbe7c416d5f371552ebae8faa9d1129546fa829f8d418b8216ac1a0aa91846",
+      "event_seq": 816614,
+      "key_id": "receipt-398e9ec12bbe",
+      "log_origin": "predicted.gg/log",
+      "order_id": "ord_5jm32abh3lfokv4ktj6nrammfy",
+      "seq": 1,
+      "server_time": "2026-12-23T04:45:38.149653Z",
+      "signature": "K+x7nkVNPc9OOGXm3Hpz98NEQfEYzIKhjkgPbWb9atRivA06BdS0s2rYhhAs/OKeoNqaTxp/EQwdPdH+NQG2CQ==",
+      "version": 1
+    }
+  }
+}
