@@ -79,9 +79,17 @@ def main():
                  "Accept": "application/json"},
         method="POST")
     with urllib.request.urlopen(permintaan, timeout=30) as jawab:
-        receipt = json.loads(jawab.read().decode("utf-8"))
+        respons = json.loads(jawab.read().decode("utf-8"))
 
-    ikatan = {"handle": handle, "order": badan, "receipt": receipt}
+    order = respons.get("order") if isinstance(respons, dict) else None
+    receipt = respons.get("receipt") if isinstance(respons, dict) else None
+    if (not isinstance(order, dict) or not isinstance(receipt, dict)
+            or not receipt.get("signature")):
+        print("respons order tidak valid: order/receipt harus objek "
+              "dan receipt harus punya signature", file=sys.stderr)
+        return 3
+
+    ikatan = {"handle": handle, "order": order, "receipt": receipt}
     teks = json.dumps(ikatan, indent=2) + "\n"
     tujuan = jalur_keluaran()
     with open(tujuan, "w", encoding="utf-8") as berkas:
